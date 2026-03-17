@@ -1,0 +1,87 @@
+/* pages/Workout.css */
+.table-container {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.cost-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.cost-table th,
+.cost-table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cost-table th {
+  background: rgba(139, 92, 246, 0.3);
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.cost-table td {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.table-input {
+  width: 80px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: white;
+  text-align: center;
+}
+
+.table-input:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.theory-container {
+  margin: 20px 0;
+}
+
+.theory-input {
+  width: 100%;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  line-height: 1.6;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.theory-input:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.theory-input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 768px) {
+  .cost-table th,
+  .cost-table td {
+    padding: 8px;
+    font-size: 12px;
+  }
+  
+  .table-input {
+    width: 60px;
+    padding: 4px;
+  }
+}

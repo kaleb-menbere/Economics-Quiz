@@ -1,0 +1,465 @@
+/* ResultBox.css */
+
+.result-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  padding: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative Background Blobs */
+.result-box::before {
+  content: '';
+  position: absolute;
+  right: -40px;
+  top: -40px;
+  width: 160px;
+  height: 160px;
+  background: linear-gradient(135deg, #fbbf24, #f97316);
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.3;
+  z-index: 0;
+}
+
+.result-box::after {
+  content: '';
+  position: absolute;
+  left: -40px;
+  bottom: -40px;
+  width: 160px;
+  height: 160px;
+  background: linear-gradient(135deg, #c084fc, #ec4899);
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.3;
+  z-index: 0;
+}
+
+/* Content */
+.result-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Icon Section */
+.result-icon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.icon-wrapper {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-perfect {
+  color: #fbbf24;
+  animation: pulse 2s infinite;
+}
+
+.icon-great {
+  color: #fbbf24;
+}
+
+.icon-pass {
+  color: #4ade80;
+}
+
+.icon-fail {
+  color: #60a5fa;
+}
+
+.icon-retry {
+  color: #fb923c;
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+/* Title */
+.result-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+/* Score Display */
+.score-display {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.score-number {
+  font-size: 48px;
+  font-weight: bold;
+  color: white;
+}
+
+.score-total {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Progress Bar */
+.progress-container {
+  width: 256px;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  margin: 0 auto 16px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 1s ease;
+}
+
+.progress-perfect {
+  background: linear-gradient(90deg, #fbbf24, #f59e0b);
+}
+
+.progress-great {
+  background: linear-gradient(90deg, #4ade80, #10b981);
+}
+
+.progress-pass {
+  background: linear-gradient(90deg, #4ade80, #059669);
+}
+
+.progress-fail {
+  background: linear-gradient(90deg, #60a5fa, #3b82f6);
+}
+
+.progress-retry {
+  background: linear-gradient(90deg, #fb923c, #ef4444);
+}
+
+/* Percentage Badge */
+.percentage-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.badge-retry {
+  background: rgba(251, 146, 60, 0.2);
+  color: #fb923c;
+}
+
+.badge-pass {
+  background: rgba(74, 222, 128, 0.2);
+  color: #4ade80;
+}
+
+.badge-fail {
+  background: rgba(251, 191, 36, 0.2);
+  color: #fbbf24;
+}
+
+/* Message Box */
+.message-box {
+  text-align: center;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.message-retry {
+  background: rgba(251, 146, 60, 0.2);
+  border: 1px solid rgba(251, 146, 60, 0.3);
+}
+
+.message-pass {
+  background: rgba(74, 222, 128, 0.2);
+  border: 1px solid rgba(74, 222, 128, 0.3);
+}
+
+.message-fail {
+  background: rgba(251, 191, 36, 0.2);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.message-text {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.message-text-retry {
+  color: #fb923c;
+}
+
+.message-text-pass {
+  color: #4ade80;
+}
+
+.message-text-fail {
+  color: #fbbf24;
+}
+
+/* Retry Button */
+.retry-section {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.retry-btn {
+  background: linear-gradient(135deg, #fb923c, #ef4444);
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 12px 32px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 10px 25px rgba(239, 68, 68, 0.3);
+  transition: all 0.3s;
+}
+
+.retry-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(239, 68, 68, 0.4);
+}
+
+.retry-btn:active {
+  transform: scale(0.95);
+}
+
+.retry-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.retry-message {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* Badges */
+.success-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+}
+
+.perfect-badge {
+  width: 64px;
+  height: 64px;
+  background: #fbbf24;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulse 2s infinite;
+}
+
+.pass-badge {
+  width: 48px;
+  height: 48px;
+  background: #4ade80;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulse 2s infinite;
+}
+
+.badge-icon {
+  width: 32px;
+  height: 32px;
+  color: #111827;
+}
+
+.badge-icon-small {
+  width: 24px;
+  height: 24px;
+  color: #111827;
+}
+
+/* Animations */
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s ease forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.5s ease forwards;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .result-box {
+    padding: 24px;
+  }
+
+  .result-title {
+    font-size: 24px;
+  }
+
+  .score-number {
+    font-size: 40px;
+  }
+
+  .score-total {
+    font-size: 18px;
+  }
+
+  .progress-container {
+    width: 200px;
+  }
+
+  .message-text {
+    font-size: 16px;
+  }
+
+  .perfect-badge {
+    width: 48px;
+    height: 48px;
+  }
+
+  .pass-badge {
+    width: 40px;
+    height: 40px;
+  }
+
+  .badge-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .badge-icon-small {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* Dark mode support (already dark by default) */
+@media (prefers-color-scheme: light) {
+  .result-box {
+    background: rgba(0, 0, 0, 0.8);
+  }
+}
+
+/* Print styles */
+@media print {
+  .result-box {
+    background: white;
+    color: black;
+    border: 2px solid #ccc;
+  }
+
+  .result-title,
+  .score-number,
+  .score-total,
+  .message-text {
+    color: black;
+  }
+
+  .progress-container {
+    background: #eee;
+  }
+
+  .progress-fill {
+    background: #000 !important;
+  }
+}
+
+/* Loading state */
+.result-box.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.result-box.loading .icon-wrapper {
+  animation: pulse 1.5s infinite;
+}
+
+/* Hover effects */
+.retry-btn:hover .retry-icon {
+  animation: spin 1s linear infinite;
+}
+
+/* Focus states */
+.retry-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(251, 146, 60, 0.5);
+}
+
+/* Custom scrollbar for result box (if needed) */
+.result-box::-webkit-scrollbar {
+  width: 6px;
+}
+
+.result-box::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.result-box::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+.result-box::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}

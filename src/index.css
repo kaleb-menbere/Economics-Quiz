@@ -1,0 +1,168 @@
+/* Simple Vibrant Theme CSS - No Tailwind */
+
+/* Root Color Palette */
+:root {
+  /* Backgrounds */
+  --bg-dark: #1a1a2e;
+  --bg-mid: #16213e;
+  --bg-light: #0f3460;
+
+  /* Primary Colors */
+  --color-purple: #9333ea;
+  --color-pink: #ec4899;
+  --color-orange: #f97316;
+  --color-yellow: #fbbf24;
+  --color-green: #10b981;
+  --color-blue: #3b82f6;
+
+  /* Text Colors */
+  --text-primary: #fcd34d;
+  --text-muted: rgba(255, 255, 255, 0.6);
+}
+
+/* Base Styles */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+}
+
+p, span, li {
+  color: white;
+}
+
+/* Containers */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Buttons */
+.button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+  border: none;
+}
+
+.button-primary {
+  background: linear-gradient(135deg, var(--color-purple), var(--color-pink));
+  color: white;
+}
+
+.button-primary:hover {
+  background: linear-gradient(135deg, var(--color-pink), var(--color-orange));
+}
+
+.button-success {
+  background: var(--color-green);
+  color: white;
+}
+
+.button-danger {
+  background: var(--color-orange);
+  color: white;
+}
+
+.button-disabled {
+  background: var(--text-muted);
+  cursor: not-allowed;
+}
+
+/* Cards / Panels */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  padding: 1rem;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+/* Question Buttons */
+.answer-btn {
+  flex: 1;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: white;
+  text-align: center;
+  margin: 0.25rem 0;
+  display: inline-block;
+}
+
+.answer-true {
+  background: var(--color-green);
+}
+
+.answer-false {
+  background: var(--color-orange);
+}
+
+.answer-selected {
+  box-shadow: 0 0 10px white;
+}
+
+/* Explanation Box */
+.explanation {
+  background: rgba(255, 255, 255, 0.1);
+  border-left: 4px solid var(--color-yellow);
+  padding: 0.75rem 1rem;
+  margin-top: 0.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* Progress Bar */
+.progress-bar {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--color-yellow);
+  transition: width 0.3s ease;
+}
+
+/* Text Utilities */
+.text-muted {
+  color: var(--text-muted);
+}
+
+.text-yellow {
+  color: var(--color-yellow);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Hover Effects */
+.hover-glow:hover {
+  box-shadow: 0 0 15px var(--color-yellow);
+  transform: scale(1.03);
+  transition: all 0.2s ease;
+}
+
+/* Smooth Scroll for top navigation */
+html {
+  scroll-behavior: smooth;
+}
